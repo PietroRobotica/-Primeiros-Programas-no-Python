@@ -7,9 +7,9 @@ intervalo_de_repeticao = int(input("Repetição:"))
 for x in range(teste, 100, intervalo_de_repeticao) : # for: Significa "Para..." (indica o início da repetição).
     print(f"x vale: {x}")
 
-# seuquencia é a variável para guardar o item da lista
+# x é a variável para guardar o item da lista
 
-# O range() é uma ferramenta para gerar sequências de números automaticamente para o for repetir.
+# O range(sequencia) é uma ferramenta para gerar sequências de números automaticamente para o for repetir.
 
 # As 3 formas mais usadas são:
 
